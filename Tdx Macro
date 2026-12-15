@@ -1,1 +1,7 @@
--- test luau
+local url = "https://raw.githubusercontent.com/Carpabara/TDX-Macro/refs/heads/main/Tdx%20Macro"
+
+print("[Github Test] fetched and ran at", os.date("%H:%M:%S"))
+print("[Github Test] place:", game.PlaceId, "| job:", game.JobId)
+
+queueonteleport('loadstring(game:HttpGet("' .. url .. '"))()')
+print("[Github Test] re-queued for next teleport")
