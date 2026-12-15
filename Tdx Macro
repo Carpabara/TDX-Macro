@@ -1,7 +1,8 @@
-local url = "https://raw.githubusercontent.com/Carpabara/TDX-Macro/refs/heads/main/Tdx%20Macro"
+print("[TDX] payload up at", os.date("%H:%M:%S"), "| place", game.PlaceId, "| job", game.JobId:sub(1, 8))
 
-print("[Github Test] fetched and ran at", os.date("%H:%M:%S"))
-print("[Github Test] place:", game.PlaceId, "| job:", game.JobId)
-
-queueonteleport('loadstring(game:HttpGet("' .. url .. '"))()')
-print("[Github Test] re-queued for next teleport")
+task.spawn(function()
+	while true do
+		print("[TDX] alive in", game.PlaceId, "-", os.date("%H:%M:%S"))
+		task.wait(15)
+	end
+end)
